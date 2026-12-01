@@ -23,6 +23,7 @@
   authors: "Shin Fujieda, Takahiro Harada"
   venue: "SIGGRAPH ASIA 2026 Technical Communications"
   year: 2026
+  acm: "https://doi.acm.org?doi=3829339.3847855"
   arxiv: "https://arxiv.org/abs/2611.12650"
   
 - title: "Patch-Based Generalized Neural Texture Upscaling"
